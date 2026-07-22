@@ -1,0 +1,19 @@
+{
+  "hosting": {
+    "public": "public_placeholder",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "run": {
+          "serviceId": "quiz-app",
+          "region": "us-central1"
+        }
+      }
+    ]
+  }
+}
